@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<style>
+
+body {
+    background:linear-gradient(to top,grey,white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+input{
+padding:10px;
+border-radius: 10px;
+border:4px;
+}
+
+.form1{
+background:linear-gradient(to right,grey,beige);
+border-radius: 10px;
+margin:40px;
+padding:10px;
+box-shadow: 0 10px 10px black;
+width:700px;
+
+}
+
+ label {
+        margin-bottom: 5px;
+        font-weight: bold;}
+
+  form {
+        display: flex;
+        flex-direction: column;
+    }
+h1{
+text-align: center;
+}
+a{width:300px;
+}
+button{
+margin:10px;
+color:white;
+padding:20px;
+background: radial-gradient(circle,black,green);
+border: 0px;
+border-radius: 5px;}
+
+button:hover{
+
+background-color: blue; 
+ transform: scale(1.05); /* Slight zoom effect */
+
+}
+</style>
+<div class="form1">
+<h1> Student Details</h1>
+
+
+<form action="sarthak" method="POST">
+<label>Student Id :</label><br>
+<input type="text" placeholder="Enter your id :" name="studentid" required><br>
+
+<label>Student name :</label><br>
+<input type="text" placeholder="Enter your Name :" name="name" required><br>
+
+<label>Email :</label><br>
+<input type="text" placeholder="example :john@gmail.com" name="email" required><br>
+
+<label>Gender :</label><br>
+<input type="text" placeholder="Enter your Gender :" name="gen" required><br>
+
+<label>Course : :</label><br>
+<input type="text" placeholder="Enter your course:" name="course" required><br>
+
+<button type="submit"  value="sarthak">Submit</button>
+
+
+</form>
+
+<form action="FindData.html">
+  <button type="submit">Find By Id</button>
+</form>
+
+
+
+<!-- ✅ Separate button for viewing all students -->
+<form action="vAll" method="POST">
+<button type="submit" value="vAll">View All Students</button>
+</form>
+
+
+</div>
+</body>
+</html>
